@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="drawer_list">
+        <item>Автомобили</item>
+        <item>Мотоциклы</item>
+        <item>Велосипеды</item>
+        <item>Автобусы</item>
+        <item>Грузовики</item>
+        <item>Поезда</item>
+        <item>Трамваи</item>
+        <item>Троллейбусы</item>
+        <item>Метро</item>
+        <item>Самолёты</item>
+        <item>Вертолёты</item>
+        <item>Корабли</item>
+        <item>Подводные лодки</item>
+        <item>Космические корабли</item>
+        <item>Электросамокаты</item>
+    </string-array>
+</resources>

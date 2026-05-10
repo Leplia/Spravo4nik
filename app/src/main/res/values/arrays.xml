@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Массивы для категорий транспорта -->
+    <string-array name="cars">
+        <item>BMW X5|bmw_x5.png|bmw_x5.html</item>
+        <item>Ford Mustang|ford_mustang.png|ford_mustang.html</item>
+        <item>Hyundai Sonata|hyundai_sonata.png|hyundai_sonata.html</item>
+    </string-array>
+    
+    <string-array name="motorcycles">
+        <item>Ducati Monster|ducati_monster.png|ducati_monster.html</item>
+        <item>Kawasaki H2|kawasaki_h2.png|kawasaki_h2.html</item>
+        <item>Harley Glide|harley_glide.png|harley_glide.html</item>
+    </string-array>
+    
+    <string-array name="bicycles">
+        <item>Cube Aimpro|cube_aimpro.png|cube_aimpro.html</item>
+        <item>Giant Escape 3|giant_escape3.png|giant_escape3.html</item>
+        <item>Hiboy S2 Pro|hiboy_s2pro.png|hiboy_s2pro.html</item>
+    </string-array>
+    
+    <string-array name="buses">
+        <item>DAF XF|daf_xf.png|daf_xf.html</item>
+    </string-array>
+    
+    <string-array name="trucks">
+        <item>Kamaz 5490|kamaz_5490.png|kamaz_5490.html</item>
+    </string-array>
+    
+    <string-array name="trains">
+        <item>ICE 3|ice3.png|ice3.html</item>
+        <item>EMD SD70|emd_sd70.png|emd_sd70.html</item>
+    </string-array>
+    
+    <string-array name="trams">
+        <item>Alstom Citadis|alstom_citadis.png|alstom_citadis.html</item>
+        <item>Bombardier Flexity 2|bombardier_flexity2.png|bombardier_flexity2.html</item>
+    </string-array>
+    
+    <string-array name="trolleybuses">
+        <item>KTM 31|ktm31.png|ktm31.html</item>
+    </string-array>
+    
+    <string-array name="metro">
+        <item>Borey 955|borey955.png|borey955.html</item>
+    </string-array>
+    
+    <string-array name="airplanes">
+        <item>Airbus A320neo|a320neo.png|a320neo.html</item>
+        <item>Airbus A380|a380.png|a380.html</item>
+        <item>Boeing 737-800|boeing737_800.png|boeing737_800.html</item>
+        <item>Boeing 787|boeing787.png|boeing787.html</item>
+        <item>Embraer E195|e195.png|e195.html</item>
+    </string-array>
+    
+    <string-array name="helicopters">
+        <item>AW139|aw139.png|aw139.html</item>
+        <item>Bell 407|bell407.png|bell407.html</item>
+        <item>EC145|ec145.png|ec145.html</item>
+    </string-array>
+    
+    <string-array name="ships">
+        <item>Emma Maersk|emma_maersk.png|emma_maersk.html</item>
+    </string-array>
+    
+    <string-array name="submarines">
+        <item>Akula 971|akula971.png|akula971.html</item>
+    </string-array>
+    
+    <string-array name="spaceships">
+        <item>Dragon 2|dragon2.png|dragon2.html</item>
+    </string-array>
+    
+    <string-array name="escooters">
+        <item>Hiboy S2 Pro|hiboy_s2pro.png|hiboy_s2pro.html</item>
+    </string-array>
+</resources>
